@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14140F">
+<title>جبستيك | تصميم معماري ومقاولات وتشطيبات في المنصورة</title>
+<meta name="description" content="جبستيك — مكتب معمارى وشركة مقاولات في المنصورة. تصميم معماري، تشطيبات، مقاولات عامة، وإشراف هندسي من أول رسمة لحد التسليم.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="[رابط الموقع]">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="جبستيك">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="جبستيك | تصميم معماري ومقاولات وتشطيبات في المنصورة">
+<meta property="og:description" content="فريق هندسي واحد يتابع مشروعك من التصميم للتنفيذ: معمار، تشطيبات، مقاولات، وإشراف هندسي في المنصورة والدقهلية.">
+<meta property="og:url" content="[رابط الموقع]">
+<!-- ضع صورة المشاركة هنا بعد رفعها (مقاس مفضل 1200×630): -->
+<meta property="og:image" content="[رابط صورة المشاركة]">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="جبستيك | تصميم معماري ومقاولات — المنصورة">
+<meta name="twitter:description" content="تصميم معماري، تشطيبات، مقاولات وإشراف هندسي في المنصورة.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2314140F'/%3E%3Cpath d='M8 24V12l8-5 8 5v12' fill='none' stroke='%23FAF8F4' stroke-width='1.6'/%3E%3Cpath d='M13 24v-7h6v7' fill='none' stroke='%23FAF8F4' stroke-width='1.6'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["GeneralContractor", "LocalBusiness"],
+  "name": "جبستيك",
+  "alternateName": "Gebstic",
+  "description": "مكتب معمارى وشركة مقاولات في المنصورة: تصميم معماري، تشطيبات، مقاولات عامة، وإشراف هندسي.",
+  "url": "[رابط الموقع]",
+  "telephone": "[رقم التليفون]",
+  "email": "[البريد الإلكتروني]",
+  "image": "[رابط صورة المشاركة]",
+  "priceRange": "[نطاق الأسعار]",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "[العنوان]",
+    "addressLocality": "المنصورة",
+    "addressRegion": "الدقهلية",
+    "addressCountry": "EG"
+  },
+  "areaServed": [
+    { "@type": "City", "name": "المنصورة" },
+    { "@type": "AdministrativeArea", "name": "الدقهلية" }
+  ],
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Saturday","Sunday","Monday","Tuesday","Wednesday","Thursday"],
+    "opens": "09:00",
+    "closes": "18:00"
+  }],
+  "founder": { "@type": "Person", "name": "[اسم المالك]" },
+  "sameAs": ["[رابط فيسبوك]", "[رابط إنستجرام]"]
+}
+</script>
+<style>
+/* ============================================================
+   جبستيك — صفحة رئيسية (تصميم مبدئي)
+   بيانات الشركة كلها في كائن COMPANY أسفل الملف (قبل إغلاق body)
+   ============================================================ */
+:root{
+  --ink:#14140F;
+  --ink-soft:#38352E;
+  --muted:#6B665C;
+  --paper:#FAF8F4;
+  --sand:#EFEAE1;
+  --sand-2:#E4DDD0;
+  --line:#DBD4C6;
+  --accent:#96583B;
+  --accent-soft:#F0E3DA;
+  --white:#FFFFFF;
+  --max:1180px;
+  --pad:20px;
+  --radius:2px;
+  --font-display:"Noto Kufi Arabic","Dubai","Segoe UI",Tahoma,Arial,sans-serif;
+  --font-body:"Noto Sans Arabic","Noto Naskh Arabic","Segoe UI",Tahoma,Arial,sans-serif;
+  --shadow:0 1px 2px rgba(20,20,15,.04), 0 18px 40px -28px rgba(20,20,15,.35);
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink-soft);
+  font-family:var(--font-body);font-size:17px;line-height:1.85;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+h1,h2,h3,h4{font-family:var(--font-display);color:var(--ink);margin:0;line-height:1.35;font-weight:700}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+::selection{background:var(--ink);color:var(--paper)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:var(--pad)}
+.skip{position:absolute;inset-inline-start:-9999px;top:0;z-index:99;background:var(--ink);color:var(--paper);padding:12px 18px}
+.skip:focus{inset-inline-start:12px;top:12px}
+.eyebrow{
+  font-family:var(--font-display);font-size:12px;font-weight:600;color:var(--accent);
+  display:inline-flex;align-items:center;gap:10px;margin:0 0 18px;
+}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--accent);display:block}
+.latin{font-family:var(--font-display);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.section{padding-block:clamp(56px,9vw,110px)}
+.section--sand{background:var(--sand)}
+.section--ink{background:var(--ink);color:#CFC9BE}
+.section--ink h2,.section--ink h3{color:var(--paper)}
+.h2{font-size:clamp(26px,5.2vw,42px);line-height:1.3}
+.lead{font-size:clamp(16px,2.6vw,19px);color:var(--muted);max-width:56ch;margin-top:16px}
+.rule{height:1px;background:var(--line);border:0;margin:0}
+/* ---------- أزرار ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:52px;padding:0 26px;border-radius:var(--radius);
+  font-family:var(--font-display);font-size:15px;font-weight:600;
+  transition:transform .25s var(--ease),background .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease);
+  border:1px solid transparent;
+}
+.btn svg{width:18px;height:18px;flex:none}
+.btn--primary{background:var(--ink);color:var(--paper)}
+.btn--primary:hover{background:var(--accent);transform:translateY(-1px)}
+.btn--ghost{border-color:var(--line);color:var(--ink);background:transparent}
+.btn--ghost:hover{border-color:var(--ink);transform:translateY(-1px)}
+.btn--light{background:var(--paper);color:var(--ink)}
+.btn--light:hover{background:var(--accent);color:var(--paper);transform:translateY(-1px)}
+.btn[data-placeholder]{}
+.btn[data-placeholder]::after{content:""}
+/* ---------- الهيدر ---------- */
+.header{position:sticky;top:0;z-index:50;background:rgba(250,248,244,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header__in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:70px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand__mark{width:34px;height:34px;flex:none}
+.brand__txt{display:flex;flex-direction:column;line-height:1.1}
+.brand__name{font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--ink)}
+.brand__sub{font-family:var(--font-display);font-size:9.5px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase;margin-top:4px}
+.nav{display:none}
+.nav a{font-family:var(--font-display);font-size:14px;font-weight:600;color:var(--ink-soft);padding:8px 2px;position:relative}
+.nav a::after{content:"";position:absolute;inset-inline:0;bottom:0;height:1px;background:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .3s var(--ease)}
+.nav a:hover::after,.nav a:focus-visible::after{transform:scaleX(1)}
+.header__cta{display:none}
+.burger{display:inline-flex;flex-direction:column;gap:5px;padding:12px;margin-inline-end:-8px}
+.burger span{width:22px;height:1.5px;background:var(--ink);transition:transform .3s var(--ease),opacity .2s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+.mnav{display:none;border-bottom:1px solid var(--line);background:var(--paper)}
+.mnav[data-open="true"]{display:block}
+.mnav ul{padding-block:10px}
+.mnav a{display:block;padding:14px 0;font-family:var(--font-display);font-size:16px;font-weight:600;border-bottom:1px solid var(--line)}
+.mnav li:last-child a{border-bottom:0}
+.mnav .btn{width:100%;margin:14px 0 18px}
+/* ---------- الهيرو ---------- */
+.hero{position:relative;overflow:hidden;background:var(--paper);border-bottom:1px solid var(--line)}
+.hero__grid{display:grid;gap:34px;padding-block:clamp(38px,7vw,80px) clamp(34px,6vw,64px)}
+.hero__title{font-size:clamp(29px,7vw,56px);line-height:1.24;letter-spacing:-.01em}
+.hero__title span{display:block}
+.hero__title em{font-style:normal;color:var(--accent);position:relative;white-space:nowrap}
+.hero__title em::after{content:"";position:absolute;inset-inline:0;bottom:.06em;height:.09em;background:var(--accent-soft);z-index:-1}
+.hero__p{font-size:clamp(16px,2.8vw,19px);color:var(--muted);max-width:46ch;margin-top:22px}
+.hero__actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero__note{font-size:13px;color:var(--muted);margin-top:14px;display:flex;align-items:center;gap:8px}
+.hero__note svg{width:14px;height:14px;color:var(--accent);flex:none}
+.hero__art{position:relative;order:-1}
+.hero__art svg{width:100%;height:auto;border-radius:var(--radius)}
+.hero__badge{
+  position:absolute;inset-inline-start:14px;bottom:14px;background:rgba(250,248,244,.94);
+  border:1px solid var(--line);padding:12px 16px;border-radius:var(--radius);
+  font-family:var(--font-display);font-size:12px;font-weight:600;color:var(--ink);
+  display:flex;align-items:center;gap:9px;box-shadow:var(--shadow);
+}
+.hero__badge b{font-size:17px;color:var(--accent);line-height:1}
+/* شريط الثقة */
+.strip{border-top:1px solid var(--line);background:var(--paper)}
+.strip__in{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line)}
+.strip__i{background:var(--paper);padding:20px 16px;text-align:center}
+.strip__n{font-family:var(--font-display);font-size:clamp(20px,4.4vw,28px);font-weight:700;color:var(--ink);line-height:1}
+.strip__n span{color:var(--accent)}
+.strip__l{font-size:12.5px;color:var(--muted);margin-top:8px;font-family:var(--font-display)}
+/* ---------- من نحن ---------- */
+.about__grid{display:grid;gap:32px}
+.about__text p+p{margin-top:16px}
+.about__quote{
+  border-inline-start:2px solid var(--accent);padding:4px 22px;margin:0;
+  font-family:var(--font-display);font-size:clamp(17px,3.4vw,21px);color:var(--ink);line-height:1.7;
+}
+.about__figure{position:relative}
+.about__figure svg{width:100%;height:auto;border:1px solid var(--line)}
+.about__figure figcaption{font-size:12.5px;color:var(--muted);margin-top:10px}
+/* ---------- الخدمات ---------- */
+.svc{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:38px}
+.svc__card{background:var(--paper);padding:28px 24px 26px;transition:background .3s var(--ease)}
+.svc__card:hover{background:var(--white)}
+.svc__ico{width:44px;height:44px;color:var(--ink);margin-bottom:20px}
+.svc__card h3{font-size:19px;margin-bottom:10px}
+.svc__card p{font-size:15.5px;color:var(--muted);line-height:1.8}
+.svc__list{margin-top:16px;display:flex;flex-wrap:wrap;gap:6px}
+.svc__list li{font-family:var(--font-display);font-size:11.5px;color:var(--ink-soft);background:var(--sand);padding:5px 10px;border-radius:20px}
+.svc__num{font-family:var(--font-display);font-size:11px;letter-spacing:.1em;color:var(--accent);display:block;margin-bottom:14px}
+/* ---------- الأعمال ---------- */
+.work__head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px}
+.work__grid{display:grid;gap:18px;margin-top:34px}
+.card{position:relative;background:var(--paper);border:1px solid var(--line);overflow:hidden;transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.card__media{position:relative;aspect-ratio:4/3;background:var(--sand);overflow:hidden}
+.card__media svg{width:100%;height:100%;transition:transform .7s var(--ease)}
+.card:hover .card__media svg{transform:scale(1.035)}
+.card__tag{
+  position:absolute;top:12px;inset-inline-start:12px;background:rgba(250,248,244,.95);
+  font-family:var(--font-display);font-size:10.5px;font-weight:600;color:var(--ink);
+  padding:5px 10px;letter-spacing:.02em;
+}
+.card__body{padding:16px 18px 20px;border-top:1px solid var(--line)}
+.card__body h3{font-size:16.5px}
+.card__body p{font-size:13.5px;color:var(--muted);margin-top:6px}
+.work__note{font-size:12.5px;color:var(--muted);margin-top:22px;display:flex;gap:8px;align-items:flex-start}
+.work__note svg{width:15px;height:15px;flex:none;color:var(--accent);margin-top:3px}
+/* ---------- لماذا نحن ---------- */
+.why__grid{display:grid;gap:14px;margin-top:36px}
+.why__i{display:flex;gap:16px;padding:22px 20px;border:1px solid rgba(250,248,244,.16);background:rgba(250,248,244,.03)}
+.why__i svg{width:22px;height:22px;flex:none;color:#C9A88E;margin-top:2px}
+.why__i h3{font-size:16.5px;margin-bottom:6px}
+.why__i p{font-size:14.5px;color:#B3ADA2;line-height:1.8}
+/* ---------- آراء ---------- */
+.tst{display:grid;gap:16px;margin-top:36px}
+.tst__c{background:var(--paper);border:1px solid var(--line);padding:26px 24px;position:relative}
+.tst__q{font-family:var(--font-display);font-size:40px;line-height:1;color:var(--sand-2);margin-bottom:-6px}
+.tst__t{font-size:16px;color:var(--ink-soft);line-height:1.9}
+.tst__a{display:flex;align-items:center;gap:12px;margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+.tst__av{width:38px;height:38px;border-radius:50%;background:var(--sand);display:grid;place-items:center;font-family:var(--font-display);font-size:14px;font-weight:700;color:var(--accent);flex:none}
+.tst__n{font-family:var(--font-display);font-size:13.5px;font-weight:600;color:var(--ink);line-height:1.4}
+.tst__r{font-size:11.5px;color:var(--muted)}
+.tst__demo{font-family:var(--font-display);font-size:10px;color:var(--accent);border:1px solid var(--accent-soft);background:var(--accent-soft);padding:3px 8px;border-radius:20px;margin-inline-start:auto}
+/* ---------- تواصل ---------- */
+.ct{display:grid;gap:30px}
+.ct__list{margin-top:26px;display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
+.ct__row{background:var(--paper);padding:18px 20px;display:flex;align-items:center;gap:14px}
+.ct__row svg{width:18px;height:18px;color:var(--accent);flex:none}
+.ct__k{font-family:var(--font-display);font-size:11.5px;color:var(--muted);display:block}
+.ct__v{font-family:var(--font-display);font-size:14.5px;font-weight:600;color:var(--ink);display:block;margin-top:2px;word-break:break-word}
+.ct__v--ph{color:var(--accent);font-weight:600}
+.form{background:var(--white);border:1px solid var(--line);padding:24px 20px 26px}
+.form h3{font-size:18px;margin-bottom:4px}
+.form__hint{font-size:13px;color:var(--muted);margin-bottom:20px}
+.field{margin-bottom:14px}
+.field label{display:block;font-family:var(--font-display);font-size:12.5px;font-weight:600;color:var(--ink);margin-bottom:7px}
+.field input,.field select,.field textarea{
+  width:100%;border:1px solid var(--line);background:var(--paper);border-radius:var(--radius);
+  padding:13px 14px;font-family:var(--font-body);font-size:15.5px;color:var(--ink);
+  transition:border-color .2s var(--ease),background .2s var(--ease);
+}
+.field textarea{min-height:104px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--ink);background:var(--white)}
+.field input::placeholder,.field textarea::placeholder{color:#A39D92}
+.form__msg{font-size:13.5px;margin-top:12px;padding:12px 14px;border:1px solid var(--accent-soft);background:var(--accent-soft);color:#6E3B26;display:none}
+.form__msg[data-show="true"]{display:block}
+.form .btn{width:100%;margin-top:6px}
+/* ---------- فوتر ---------- */
+.ft{background:var(--ink);color:#9C968B;padding-block:48px 28px}
+.ft__grid{display:grid;gap:32px}
+.ft .brand__name{color:var(--paper)}
+.ft .brand__sub{color:#8A8478}
+.ft p{font-size:14px;line-height:1.9;max-width:34ch}
+.ft h4{font-family:var(--font-display);font-size:12px;letter-spacing:.12em;color:var(--paper);margin-bottom:14px;text-transform:uppercase}
+.ft ul li{margin-bottom:10px}
+.ft ul a{font-size:14.5px;color:#B7B1A6;transition:color .2s}
+.ft ul a:hover{color:var(--paper)}
+.ft__bottom{margin-top:38px;padding-top:20px;border-top:1px solid rgba(250,248,244,.12);display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:12px;color:#7E786D}
+/* ---------- حركة الظهور ---------- */
+[data-reveal]{opacity:0;transform:translateY(16px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+[data-reveal].is-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  [data-reveal]{opacity:1;transform:none;transition:none}
+  .btn,.card,.card__media svg{transition:none}
+}
+/* ---------- استجابة ---------- */
+@media (min-width:600px){
+  :root{--pad:28px}
+  .strip__in{grid-template-columns:repeat(4,1fr)}
+  .work__grid{grid-template-columns:repeat(2,1fr)}
+  .tst{grid-template-columns:repeat(2,1fr)}
+  .form{padding:30px 28px 32px}
+  .hero__actions .btn{min-width:180px}
+}
+@media (min-width:768px){
+  :root{--pad:36px}
+  .header__in{min-height:80px}
+  .svc{grid-template-columns:repeat(2,1fr)}
+  .why__grid{grid-template-columns:repeat(2,1fr)}
+  .ct__list{grid-template-columns:repeat(2,1fr)}
+  .ft__grid{grid-template-columns:1.4fr 1fr 1fr}
+}
+@media (min-width:900px){
+  :root{--pad:40px}
+  .nav{display:flex;align-items:center;gap:28px}
+  .header__cta{display:inline-flex}
+  .burger{display:none}
+  .mnav{display:none !important}
+  .hero__grid{grid-template-columns:1.05fr .95fr;align-items:center;gap:56px}
+  .hero__art{order:0}
+  .about__grid{grid-template-columns:1.15fr .85fr;gap:56px;align-items:start}
+  .svc{grid-template-columns:repeat(4,1fr)}
+  .work__grid{grid-template-columns:repeat(3,1fr)}
+  .tst{grid-template-columns:repeat(3,1fr)}
+  .ct{grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+  .why__grid{grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(250,248,244,.16)}
+  .why__i{border:0;background:transparent;padding:28px 26px}
+  .section{padding-block:clamp(72px,7vw,120px)}
+  .strip__i{padding:26px 18px}
+}
+@media (min-width:1100px){
+  .hero__grid{padding-block:96px 88px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">تخطي إلى المحتوى الرئيسي</a>
+
+<header class="header">
+  <div class="wrap header__in">
+    <a class="brand" href="#top" aria-label="جبستيك — الصفحة الرئيسية">
+      <svg class="brand__mark" viewBox="0 0 34 34" aria-hidden="true" fill="none">
+        <rect x=".75" y=".75" width="32.5" height="32.5" stroke="#14140F" stroke-width="1.2"/>
+        <path d="M9 27V13.6L17 9l8 4.6V27" stroke="#14140F" stroke-width="1.3"/>
+        <path d="M13.6 27v-7.4h6.8V27" stroke="#14140F" stroke-width="1.3"/>
+        <path d="M17 9v4.6" stroke="#96583B" stroke-width="1.3"/>
+      </svg>
+      <span class="brand__txt">
+        <span class="brand__name">جبستيك</span>
+        <span class="brand__sub">Architecture &amp; Contracting</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <a href="#about">من نحن</a>
+      <a href="#services">خدماتنا</a>
+      <a href="#work">أعمالنا</a>
+      <a href="#why">لماذا نحن</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+    <a class="btn btn--primary header__cta" href="#contact">اطلب معاينة</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="فتح القائمة">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mnav" id="mnav">
+    <div class="wrap">
+      <ul>
+        <li><a href="#about">من نحن</a></li>
+        <li><a href="#services">خدماتنا</a></li>
+        <li><a href="#work">أعمالنا</a></li>
+        <li><a href="#why">لماذا نحن</a></li>
+        <li><a href="#contact">تواصل</a></li>
+      </ul>
+      <a class="btn btn--primary" href="#contact">اطلب معاينة</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- ================= الهيرو ================= -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero__grid">
+      <div>
+        <p class="eyebrow">المنصورة · الدقهلية</p>
+        <h1 class="hero__title" id="hero-title"><span>نُصمّم ونُنفّذ ونُشرف</span><span>حتى <em>آخر تفصيلة</em>.</span></h1>
+        <p class="hero__p">جبستيك — مكتب معماري وشركة مقاولات. فريق هندسي واحد يمسك مشروعك من أول رسمة على الورق لحد تسليم المفتاح، بجدول زمني واضح وميزانية مكتوبة.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" data-company-href="whatsapp" href="#contact">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21a9 9 0 1 0-7.7-4.3L3 21l4.4-1.2A9 9 0 0 0 12 21Z" stroke="currentColor" stroke-width="1.5"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5.6 0 1-.5 1-1l-1.4-.9-1 .8c-1-.4-1.9-1.3-2.3-2.3l.8-1-.9-1.4c-.5 0-1 .4-1 1Z" fill="currentColor"/></svg>
+            واتساب فوري
+          </a>
+          <a class="btn btn--ghost" data-company-href="tel" href="#contact">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3c0 1.1-.9 2-2 2A16.5 16.5 0 0 1 4.5 5.5c0-1.1.9-2 2-2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            اتصل بنا
+          </a>
+        </div>
+        <p class="hero__note">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 4.5 6.2v5.4c0 4.3 3.1 8.2 7.5 9.4 4.4-1.2 7.5-5.1 7.5-9.4V6.2L12 3Z" stroke="currentColor" stroke-width="1.5"/><path d="m8.8 12 2.2 2.2 4.2-4.4" stroke="currentColor" stroke-width="1.5"/></svg>
+          معاينة مجانية للموقع + عرض سعر مكتوب قبل أي التزام
+        </p>
+      </div>
+
+      <div class="hero__art">
+        <svg viewBox="0 0 640 700" role="img" aria-labelledby="art-title art-desc">
+          <title id="art-title">رسم معماري لواجهة فيلا</title>
+          <desc id="art-desc">رسم خطي لواجهة مبنى بقوس كبير ونوافذ رأسية، بلون رملي وخطوط داكنة.</desc>
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#F3EEE5"/>
+              <stop offset="1" stop-color="#E7DFD2"/>
+            </linearGradient>
+            <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#DCD3C4"/>
+              <stop offset="1" stop-color="#CFC5B4"/>
+            </linearGradient>
+            <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+              <path d="M32 0H0V32" fill="none" stroke="#14140F" stroke-opacity=".05" stroke-width="1"/>
+            </pattern>
+            <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+              <line x1="0" y1="0" x2="0" y2="7" stroke="#14140F" stroke-opacity=".07" stroke-width="1"/>
+            </pattern>
+          </defs>
+          <rect width="640" height="700" fill="url(#sky)"/>
+          <rect width="640" height="700" fill="url(#grid)"/>
+          <circle cx="150" cy="150" r="62" fill="none" stroke="#96583B" stroke-opacity=".35" stroke-width="1.2"/>
+          <circle cx="150" cy="150" r="34" fill="#96583B" fill-opacity=".1"/>
+          <!-- الكتلة الرئيسية -->
+          <path d="M210 700V300a105 105 0 0 1 210 0v400Z" fill="#FAF8F4" stroke="#14140F" stroke-opacity=".55" stroke-width="1.4"/>
+          <path d="M232 700V304a83 83 0 0 1 166 0v396" fill="none" stroke="#14140F" stroke-opacity=".22" stroke-width="1"/>
+          <!-- نوافذ -->
+          <rect x="262" y="330" width="26" height="150" fill="url(#glass)" stroke="#14140F" stroke-opacity=".3" stroke-width="1"/>
+          <rect x="342" y="330" width="26" height="150" fill="url(#glass)" stroke="#14140F" stroke-opacity=".3" stroke-width="1"/>
+          <rect x="296" y="330" width="72" height="26" fill="none" stroke="#14140F" stroke-opacity=".3" stroke-width="1"/>
+          <!-- باب -->
+          <rect x="292" y="560" width="80" height="140" fill="url(#glass)" stroke="#14140F" stroke-opacity=".45" stroke-width="1.2"/>
+          <path d="M332 560v140" stroke="#14140F" stroke-opacity=".3" stroke-width="1"/>
+          <!-- الكتلة اليسرى -->
+          <path d="M84 700V470a56 56 0 0 1 112 0v230Z" fill="#F4EFE6" stroke="#14140F" stroke-opacity=".45" stroke-width="1.2"/>
+          <rect x="112" y="500" width="22" height="70" fill="url(#glass)" stroke="#14140F" stroke-opacity=".25" stroke-width="1"/>
+          <rect x="146" y="500" width="22" height="70" fill="url(#glass)" stroke="#14140F" stroke-opacity=".25" stroke-width="1"/>
+          <!-- البرج -->
+          <rect x="466" y="236" width="118" height="464" fill="#FAF8F4" stroke="#14140F" stroke-opacity=".5" stroke-width="1.3"/>
+          <g stroke="#14140F" stroke-opacity=".28" stroke-width="1">
+            <path d="M466 306h118M466 376h118M466 446h118M466 516h118M466 586h118M466 656h118"/>
+            <path d="M525 236v464"/>
+          </g>
+          <rect x="478" y="252" width="34" height="40" fill="url(#glass)" stroke="#14140F" stroke-opacity=".22" stroke-width="1"/>
+          <rect x="540" y="252" width="34" height="40" fill="url(#glass)" stroke="#14140F" stroke-opacity=".22" stroke-width="1"/>
+          <!-- ظل -->
+          <path d="M84 700h520v-14H84Z" fill="url(#hatch)"/>
+          <!-- الأرض -->
+          <path d="M0 700h640" stroke="#14140F" stroke-opacity=".5" stroke-width="1.4"/>
+          <path d="M0 700v-46h64v46M576 700v-30h64v30" fill="none" stroke="#14140F" stroke-opacity=".18" stroke-width="1"/>
+          <path d="M40 654v-34M40 620c14-8 22-20 22-34M40 620c-12-6-20-18-20-32" fill="none" stroke="#14140F" stroke-opacity=".25" stroke-width="1.2"/>
+        </svg>
+        <div class="hero__badge">
+          <b>[١٠]</b>
+          <span>سنين خبرة<br>في السوق</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip" aria-label="أرقام سريعة">
+    <div class="wrap"><div class="strip__in">
+      <div class="strip__i"><div class="strip__n">[١٢]</div><div class="strip__l">سنة خبرة</div></div>
+      <div class="strip__i"><div class="strip__n">[٨٥]</div><div class="strip__l">مشروع منفّذ</div></div>
+      <div class="strip__i"><div class="strip__n">[١٤٠]</div><div class="strip__l">عميل</div></div>
+      <div class="strip__i"><div class="strip__n">١٠٠٪</div><div class="strip__l">تسليم بجدول زمني</div></div>
+    </div></div>
+  </div>
+  <!-- ================= من نحن ================= -->
+  <section class="section" id="about" aria-labelledby="about-h">
+    <div class="wrap about__grid">
+      <div class="about__text" data-reveal>
+        <p class="eyebrow">من نحن</p>
+        <h2 class="h2" id="about-h">مكتب هندسي واحد يمسك المشروع من أوله لآخره</h2>
+        <p class="lead">في جبستيك بنشتغل بطريقة مختلفة عن السائد: مش بنسلّم رسمة ونسيبك تدوّر على مقاول. نفس الفريق اللي صمّم هو اللي ينفّذ ويشرف، فالمسؤولية واحدة والخطأ مالوش مكان يختفي فيه.</p>
+        <p style="margin-top:16px">بنشتغل في المنصورة والدقهلية، في الفلل والعمارات السكنية والوحدات الإدارية والتجارية. كل مشروع بيبدأ بجلسة تفهم احتياجك وميزانيتك، وبعدها بنسلّمك حزمة كاملة: تصاميم، جدول كميات، جدول زمني، وعقد واضح بالبنود.</p>
+        <blockquote class="about__quote" style="margin-top:26px">«الشغل الحقيقي مش في الرسمة الحلوة، الشغل في إن البيت يطلع زي الرسمة بالظبط.»</blockquote>
+        <p style="margin-top:18px;font-size:14px;color:var(--muted)">[اسم المالك] — المؤسس</p>
+      </div>
+      <figure class="about__figure" data-reveal>
+        <svg viewBox="0 0 460 400" role="img" aria-labelledby="plan-title plan-desc">
+          <title id="plan-title">رسم توضيحي لمسقط أفقي</title>
+          <desc id="plan-desc">مسقط أفقي مبسّط لوحدة سكنية بخطوط رفيعة، يوضح تقسيم الغرف والأبعاد.</desc>
+          <rect width="460" height="400" fill="#F3EEE5"/>
+          <g stroke="#14140F" stroke-opacity=".5" stroke-width="1.3" fill="none">
+            <rect x="40" y="40" width="380" height="320"/>
+            <path d="M40 210h150M190 40v170M190 210h150M340 210v150M260 210v150"/>
+          </g>
+          <g stroke="#14140F" stroke-opacity=".18" stroke-width="1">
+            <path d="M40 125h150M265 40v170M120 210v150M340 285h80"/>
+            <circle cx="215" cy="290" r="26"/>
+          </g>
+          <g fill="none" stroke="#96583B" stroke-opacity=".75" stroke-width="1.4">
+            <path d="M60 190h26"/><path d="M250 190h26"/><path d="M60 80v26"/><path d="M250 100v26"/>
+          </g>
+          <g font-family="Noto Kufi Arabic, sans-serif" font-size="9" fill="#6B665C">
+            <text x="70" y="70">استقبال</text>
+            <text x="215" y="70">معيشة</text>
+            <text x="70" y="245">نوم ١</text>
+            <text x="215" y="245">نوم ٢</text>
+            <text x="352" y="245">مطبخ</text>
+            <text x="352" y="320">حمام</text>
+          </g>
+          <g stroke="#14140F" stroke-opacity=".35" stroke-width="1">
+            <path d="M40 375h380M40 370v10M420 370v10"/>
+          </g>
+          <text x="230" y="392" text-anchor="middle" font-family="Noto Kufi Arabic, sans-serif" font-size="9" fill="#6B665C">مسقط أفقي — رسم توضيحي</text>
+        </svg>
+        <figcaption>رسم توضيحي للشكل فقط — ليس مشروعًا منفّذًا.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================= الخدمات ================= -->
+  <section class="section section--sand" id="services" aria-labelledby="svc-h">
+    <div class="wrap">
+      <div data-reveal>
+        <p class="eyebrow">خدماتنا</p>
+        <h2 class="h2" id="svc-h">أربع خدمات، خط واحد متصل</h2>
+        <p class="lead">تقدر تاخد خدمة واحدة، أو تسلّمنا المشروع كله من التصميم للتسليم. في الحالتين المسؤولية عندنا.</p>
+      </div>
+      <div class="svc">
+        <article class="svc__card" data-reveal>
+          <span class="svc__num">٠١</span>
+          <svg class="svc__ico" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+            <path d="M22 5 6 39h32L22 5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            <circle cx="22" cy="14" r="2.4" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M22 17v14" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M15 31h14" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+          <h3>التصميم المعماري</h3>
+          <p>تصميم من الصفر على مساحة الأرض وطريقة حياتك: مساقط، واجهات، ومشاهد ثلاثية الأبعاد توضح الشكل النهائي قبل ما تدفع مليم في البناء.</p>
+          <ul class="svc__list"><li>مساقط أفقية</li><li>واجهات</li><li>3D</li><li>رسومات تنفيذية</li></ul>
+        </article>
+        <article class="svc__card" data-reveal>
+          <span class="svc__num">٠٢</span>
+          <svg class="svc__ico" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+            <path d="M8 36h28" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M12 36V19l10-7 10 7v17" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M18 36v-9h8v9" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M31 15l5-5" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+          <h3>التشطيبات</h3>
+          <p>تشطيب كامل أو على المحارة، بمستويات وسعر لكل متر واضح. بنوريك عينات الخامات قبل الشراء، وبنكتب اسم الماركة والكمية في العقد.</p>
+          <ul class="svc__list"><li>سوبر لوكس</li><li>نصف تشطيب</li><li>جبس وديكور</li><li>أعمال كهرباء وسباكة</li></ul>
+        </article>
+        <article class="svc__card" data-reveal>
+          <span class="svc__num">٠٣</span>
+          <svg class="svc__ico" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+            <path d="M4 38h36" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M10 38V16h9v22M23 38V9h11v29" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M26 15h5M26 21h5M26 27h5M13 22h3M13 28h3" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+          <h3>المقاولات العامة</h3>
+          <p>تنفيذ الهيكل والأعمال الخرسانية والمبانى بإشراف مهندس مقيم. جدول زمني بالأسابيع، وتقارير صوّر أسبوعية على واتساب.</p>
+          <ul class="svc__list"><li>أعمال خرسانية</li><li>مبانى</li><li>ترميم</li><li>تسليم على المفتاح</li></ul>
+        </article>
+        <article class="svc__card" data-reveal>
+          <span class="svc__num">٠٤</span>
+          <svg class="svc__ico" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+            <rect x="9" y="6" width="26" height="32" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M15 15h6M15 22h14M15 29h10" stroke="currentColor" stroke-width="1.5"/>
+            <path d="m27 33 3.5 3.5L38 29" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+          <h3>الإشراف الهندسي</h3>
+          <p>لو عندك مقاول وعايز حد يراقب. بنزور الموقع بجدول متفق عليه، ونرفع تقرير مكتوب بملاحظات التنفيذ والمخالفات قبل ما تتكرر.</p>
+          <ul class="svc__list"><li>زيارات دورية</li><li>تقرير مكتوب</li><li>مراجعة كميات</li><li>استلام مراحل</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- ================= أعمالنا ================= -->
+  <section class="section" id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="work__head" data-reveal>
+        <div>
+          <p class="eyebrow">أعمالنا</p>
+          <h2 class="h2" id="work-h">مشاريع بنفتخر بيها</h2>
+        </div>
+        <p class="latin">Selected Work</p>
+      </div>
+      <div class="work__grid">
+        <article class="card" data-reveal>
+          <div class="card__media">
+            <span class="card__tag">تصميم + تنفيذ</span>
+            <svg viewBox="0 0 400 300" role="img" aria-label="رسم لواجهة فيلا سكنية بقوس كبير">
+              <rect width="400" height="300" fill="#E9E2D5"/>
+              <path d="M0 250h400" stroke="#14140F" stroke-opacity=".35" stroke-width="1.2"/>
+              <path d="M60 250V120l80-42 80 42v130Z" fill="#FAF8F4" stroke="#14140F" stroke-opacity=".5" stroke-width="1.2"/>
+              <path d="M110 250v-64a30 30 0 0 1 60 0v64" fill="#DCD3C4" stroke="#14140F" stroke-opacity=".45" stroke-width="1.2"/>
+              <rect x="186" y="130" width="26" height="52" fill="#DCD3C4" stroke="#14140F" stroke-opacity=".35" stroke-width="1"/>
+              <path d="M220 250V150h100v100Z" fill="#F4EFE6" stroke="#14140F" stroke-opacity=".4" stroke-width="1.2"/>
+              <path d="M220 180h100M220 210h100M270 150v100" stroke="#14140F" stroke-opacity=".22" stroke-width="1"/>
+              <circle cx="330" cy="60" r="20" fill="none" stroke="#96583B" stroke-opacity=".45" stroke-width="1.2"/>
+            </svg>
+          </div>
+          <div class="card__body"><h3>فيلا سكنية — المنصورة</h3><p>٣ أدوار · ٤٢٠ م² · تسليم على المفتاح</p></div>
+        </article>
+
+        <article class="card" data-reveal>
+          <div class="card__media">
+            <span class="card__tag">مقاولات</span>
+            <svg viewBox="0 0 400 300" role="img" aria-label="رسم لعمارة سكنية بشبكة بلكونات">
+              <rect width="400" height="300" fill="#E4DDD0"/>
+              <path d="M0 262h400" stroke="#14140F" stroke-opacity=".35" stroke-width="1.2"/>
+              <rect x="90" y="40" width="220" height="222" fill="#FAF8F4" stroke="#14140F" stroke-opacity=".5" stroke-width="1.2"/>
+              <g stroke="#14140F" stroke-opacity=".3" stroke-width="1">
+                <path d="M90 96h220M90 152h220M90 208h220"/>
+                <path d="M164 40v222M238 40v222"/>
+              </g>
+              <g fill="#DCD3C4" stroke="#14140F" stroke-opacity=".3" stroke-width="1">
+                <rect x="102" y="60" width="48" height="26"/><rect x="176" y="60" width="48" height="26"/><rect x="250" y="60" width="48" height="26"/>
+                <rect x="102" y="116" width="48" height="26"/><rect x="176" y="116" width="48" height="26"/><rect x="250" y="116" width="48" height="26"/>
+                <rect x="102" y="172" width="48" height="26"/><rect x="176" y="172" width="48" height="26"/><rect x="250" y="172" width="48" height="26"/>
+              </g>
+              <path d="M90 232h220" stroke="#96583B" stroke-opacity=".4" stroke-width="1.4"/>
+            </svg>
+          </div>
+          <div class="card__body"><h3>عمارة سكنية — طلخا</h3><p>٦ أدوار · هيكل وتشطيب · ٢٠٢٣</p></div>
+        </article>
+
+        <article class="card" data-reveal>
+          <div class="card__media">
+            <span class="card__tag">تشطيبات</span>
+            <svg viewBox="0 0 400 300" role="img" aria-label="رسم منظوري لغرفة معيشة بنافذة كبيرة">
+              <rect width="400" height="300" fill="#EFEAE1"/>
+              <g stroke="#14140F" stroke-opacity=".45" stroke-width="1.2" fill="none">
+                <path d="M40 40h320v220H40z"/>
+                <path d="M40 40l60-20h200l60 20"/>
+                <path d="M250 40v220"/>
+                <path d="M250 70h100v90h-100z"/>
+              </g>
+              <path d="M250 70l10-8h90l-10 8M340 70l10-8v90l-10 8" fill="none" stroke="#14140F" stroke-opacity=".2" stroke-width="1"/>
+              <g stroke="#14140F" stroke-opacity=".35" stroke-width="1.2" fill="#DCD3C4">
+                <rect x="60" y="190" width="150" height="40" rx="4"/>
+                <rect x="60" y="160" width="46" height="30" rx="3"/>
+              </g>
+              <circle cx="330" cy="215" r="16" fill="none" stroke="#96583B" stroke-opacity=".45" stroke-width="1.2"/>
+            </svg>
+          </div>
+          <div class="card__body"><h3>شقة ١٤٥ م — حي الزعفران</h3><p>تشطيب سوبر لوكس · ٢٠٢٤</p></div>
+        </article>
+
+        <article class="card" data-reveal>
+          <div class="card__media">
+            <span class="card__tag">تجاري</span>
+            <svg viewBox="0 0 400 300" role="img" aria-label="رسم لواجهة محل تجاري بلافتة ومظلة">
+              <rect width="400" height="300" fill="#E9E2D5"/>
+              <path d="M0 258h400" stroke="#14140F" stroke-opacity=".35" stroke-width="1.2"/>
+              <rect x="70" y="70" width="260" height="188" fill="#FAF8F4" stroke="#14140F" stroke-opacity=".5" stroke-width="1.2"/>
+              <rect x="70" y="70" width="260" height="40" fill="#14140F" fill-opacity=".82"/>
+              <g fill="#FAF8F4" fill-opacity=".7">
+                <rect x="96" y="85" width="52" height="10"/><rect x="160" y="85" width="80" height="10"/><rect x="252" y="85" width="52" height="10"/>
+              </g>
+              <rect x="96" y="132" width="140" height="126" fill="#DCD3C4" stroke="#14140F" stroke-opacity=".4" stroke-width="1.2"/>
+              <path d="M96 176h140M166 132v126" stroke="#14140F" stroke-opacity=".22" stroke-width="1"/>
+              <rect x="256" y="150" width="50" height="108" fill="#F4EFE6" stroke="#14140F" stroke-opacity=".4" stroke-width="1.2"/>
+              <path d="M60 210h290" stroke="#96583B" stroke-opacity=".4" stroke-width="1.4"/>
+            </svg>
+          </div>
+          <div class="card__body"><h3>محل تجاري — شارع الجيش</h3><p>واجهة وتشطيب داخلي · ٢٠٢٤</p></div>
+        </article>
+
+        <article class="card" data-reveal>
+          <div class="card__media">
+            <span class="card__tag">تصميم</span>
+            <svg viewBox="0 0 400 300" role="img" aria-label="رسم لفيلا ساحلية بسقف مائل وأفق البحر">
+              <rect width="400" height="300" fill="#EFEAE1"/>
+              <path d="M0 196h400" stroke="#14140F" stroke-opacity=".18" stroke-width="1"/>
+              <path d="M0 214h400" stroke="#14140F" stroke-opacity=".12" stroke-width="1"/>
+              <path d="M0 236h400" stroke="#14140F" stroke-opacity=".35" stroke-width="1.2"/>
+              <path d="M80 236V140l60-46 60 46v96Z" fill="#FAF8F4" stroke="#14140F" stroke-opacity=".5" stroke-width="1.2"/>
+              <path d="M110 236v-52a30 30 0 0 1 60 0v52" fill="#DCD3C4" stroke="#14140F" stroke-opacity=".4" stroke-width="1.2"/>
+              <path d="M200 236V166h96v70Z" fill="#F4EFE6" stroke="#14140F" stroke-opacity=".4" stroke-width="1.2"/>
+              <path d="M200 190h96M248 166v70" stroke="#14140F" stroke-opacity=".22" stroke-width="1"/>
+              <path d="M296 236l40-24" stroke="#14140F" stroke-opacity=".3" stroke-width="1.2"/>
+              <circle cx="64" cy="60" r="18" fill="none" stroke="#96583B" stroke-opacity=".45" stroke-width="1.2"/>
+            </svg>
+          </div>
+          <div class="card__body"><h3>فيلا — جمصة</h3><p>تصميم معماري وواجهات · ٢٠٢٥</p></div>
+        </article>
+
+        <article class="card" data-reveal>
+          <div class="card__media">
+            <span class="card__tag">إشراف</span>
+            <svg viewBox="0 0 400 300" role="img" aria-label="رسم لسلم داخلي بدرابزين">
+              <rect width="400" height="300" fill="#E9E2D5"/>
+              <circle cx="322" cy="72" r="26" fill="none" stroke="#96583B" stroke-opacity=".4" stroke-width="1.2"/>
+              <path d="M0 250h400" stroke="#14140F" stroke-opacity=".35" stroke-width="1.2"/>
+              <path d="M40 250v-18h34v-24h34v-24h34v-24h34v-24h34v-24h34" fill="#FAF8F4" stroke="#14140F" stroke-opacity=".5" stroke-width="1.3" stroke-linejoin="round"/>
+              <path d="M40 214h272" stroke="#14140F" stroke-opacity=".18" stroke-width="1"/>
+              <path d="M74 232v18M108 208v42M142 184v66M176 160v90M210 136v114M244 112v138M278 88v162" stroke="#14140F" stroke-opacity=".22" stroke-width="1"/>
+              <path d="M40 196h238" stroke="#14140F" stroke-opacity=".45" stroke-width="1.4"/>
+              <path d="M40 196v-14M278 82v-14M40 182l238-100" stroke="#14140F" stroke-opacity=".3" stroke-width="1.2"/>
+              <path d="M300 250v-40h60v40" fill="none" stroke="#14140F" stroke-opacity=".3" stroke-width="1.2"/>
+            </svg>
+          </div>
+          <div class="card__body"><h3>عيادة — المنصورة</h3><p>إشراف وتشطيب · ٢٠٢٥</p></div>
+        </article>
+      </div>
+      <p class="work__note">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M12 11v5M12 8h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <span>الصور والمساقط في هذه النسخة رسومات توضيحية بأسماء محايدة — تُستبدل بصور المشاريع الفعلية قبل النشر.</span>
+      </p>
+    </div>
+  </section>
+  <!-- ================= أرقام + لماذا نحن ================= -->
+  <section class="section section--ink" id="why" aria-labelledby="why-h">
+    <div class="wrap">
+      <div data-reveal>
+        <p class="eyebrow" style="color:#C9A88E">بالأرقام</p>
+        <h2 class="h2" id="why-h">مش بنقول كلام، بنقول أرقام</h2>
+      </div>
+      <div class="strip__in" style="background:rgba(250,248,244,.14);margin-top:34px" data-reveal>
+        <div class="strip__i" style="background:var(--ink)">
+          <div class="strip__n" style="color:var(--paper)">[١٢]</div>
+          <div class="strip__l" style="color:#9C968B">سنة خبرة في التنفيذ</div>
+        </div>
+        <div class="strip__i" style="background:var(--ink)">
+          <div class="strip__n" style="color:var(--paper)">[٨٥]</div>
+          <div class="strip__l" style="color:#9C968B">مشروع تم تسليمه</div>
+        </div>
+        <div class="strip__i" style="background:var(--ink)">
+          <div class="strip__n" style="color:var(--paper)">[١٤٠]</div>
+          <div class="strip__l" style="color:#9C968B">عميل في الدقهلية</div>
+        </div>
+        <div class="strip__i" style="background:var(--ink)">
+          <div class="strip__n" style="color:var(--paper)">[٩٠]٪</div>
+          <div class="strip__l" style="color:#9C968B">من الشغل بترشيح عميل</div>
+        </div>
+      </div>
+      <p style="font-size:12px;color:#7E786D;margin-top:14px">أرقام توضيحية في هذه النسخة — تُستبدل بالأرقام الفعلية للشركة.</p>
+
+      <hr class="rule" style="background:rgba(250,248,244,.14);margin-block:clamp(38px,6vw,64px)">
+
+      <div data-reveal>
+        <p class="eyebrow" style="color:#C9A88E">لماذا نحن</p>
+        <h2 class="h2" style="max-width:22ch">أربع حاجات بتفرق فعلًا في مشروعك</h2>
+      </div>
+      <div class="why__grid">
+        <div class="why__i" data-reveal>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v18M5 8l7-5 7 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M5 8v8h14V8" stroke="currentColor" stroke-width="1.5"/></svg>
+          <div><h3>سعر مكتوب من الأول</h3><p>جدول كميات مفصّل بالبنود قبل بداية الشغل. مفيش «هنجيب كذا ونشوف» في نص الطريق.</p></div>
+        </div>
+        <div class="why__i" data-reveal>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v5l3.5 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <div><h3>جدول زمني بنلتزم بيه</h3><p>خطة أسابيع لكل مرحلة، وتقرير أسبوعي بالصور. لو حصل تأخير تعرف سببه في نفس الأسبوع.</p></div>
+        </div>
+        <div class="why__i" data-reveal>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9 20v-6h6v6" stroke="currentColor" stroke-width="1.5"/></svg>
+          <div><h3>فريق واحد مش أطراف متفرقة</h3><p>المعماري والمقاول والمشرف تحت مسؤولية واحدة. مش هتلاقي كل واحد بيحمّل التاني الخطأ.</p></div>
+        </div>
+        <div class="why__i" data-reveal>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 12 2.5 2.5L16 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><rect x="3.5" y="4.5" width="17" height="15" rx="1.5" stroke="currentColor" stroke-width="1.5"/></svg>
+          <div><h3>ضمان بعد التسليم</h3><p>ضمان على أعمال التشطيب والعزل لمدة متفق عليها في العقد، وزيارة صيانة بعد الاستلام.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= آراء العملاء ================= -->
+  <section class="section" id="testimonials" aria-labelledby="tst-h">
+    <div class="wrap">
+      <div data-reveal>
+        <p class="eyebrow">آراء العملاء</p>
+        <h2 class="h2" id="tst-h">ناس اشتغلنا معاهم</h2>
+      </div>
+      <div class="tst">
+        <article class="tst__c" data-reveal>
+          <div class="tst__q" aria-hidden="true">”</div>
+          <p class="tst__t">أول مرة أحس إن المقاول بيبعتلي صورة الشغل كل أسبوع من غير ما أطلب. الفيلا خلصت في الميعاد اللي اتقال من أول يوم.</p>
+          <div class="tst__a">
+            <div class="tst__av" aria-hidden="true">أ</div>
+            <div><div class="tst__n">[اسم العميل]</div><div class="tst__r">فيلا سكنية — المنصورة</div></div>
+            <span class="tst__demo">نموذج للعرض</span>
+          </div>
+        </article>
+        <article class="tst__c" data-reveal>
+          <div class="tst__q" aria-hidden="true">”</div>
+          <p class="tst__t">اللي عجبني إن السعر ماغيرش ولا جنيه بعد الاتفاق. كل بند كان مكتوب، وأي زيادة كانت بموافقتي وبورقة.</p>
+          <div class="tst__a">
+            <div class="tst__av" aria-hidden="true">م</div>
+            <div><div class="tst__n">[اسم العميل]</div><div class="tst__r">شقة ١٤٥ م — الزعفران</div></div>
+            <span class="tst__demo">نموذج للعرض</span>
+          </div>
+        </article>
+        <article class="tst__c" data-reveal>
+          <div class="tst__q" aria-hidden="true">”</div>
+          <p class="tst__t">كان عندي محل وعايز أفتحه بسرعة قبل الموسم. خلصوا الواجهة والتشطيب في ٢١ يوم بالظبط زي ما وعدوا.</p>
+          <div class="tst__a">
+            <div class="tst__av" aria-hidden="true">س</div>
+            <div><div class="tst__n">[اسم العميل]</div><div class="tst__r">محل تجاري — شارع الجيش</div></div>
+            <span class="tst__demo">نموذج للعرض</span>
+          </div>
+        </article>
+      </div>
+      <p class="work__note">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M12 11v5M12 8h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <span>الآراء دي نماذج لشكل القسم في التصميم — تُستبدل بآراء عملاء حقيقيين بعد أخذ موافقتهم.</span>
+      </p>
+    </div>
+  </section>
+  <!-- ================= تواصل ================= -->
+  <section class="section section--sand" id="contact" aria-labelledby="ct-h">
+    <div class="wrap ct">
+      <div data-reveal>
+        <p class="eyebrow">تواصل</p>
+        <h2 class="h2" id="ct-h">خلينا نتكلم عن مشروعك</h2>
+        <p class="lead">ابعتلنا نوع المشروع والمساحة التقريبية، وهنرد عليك في نفس يوم العمل بموعد معاينة. المعاينة الأولى مجانية داخل المنصورة.</p>
+        <div class="ct__list">
+          <div class="ct__row">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21a9 9 0 1 0-7.7-4.3L3 21l4.4-1.2A9 9 0 0 0 12 21Z" stroke="currentColor" stroke-width="1.5"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5.6 0 1-.5 1-1l-1.4-.9-1 .8c-1-.4-1.9-1.3-2.3-2.3l.8-1-.9-1.4c-.5 0-1 .4-1 1Z" fill="currentColor"/></svg>
+            <div><span class="ct__k">واتساب</span><a class="ct__v ct__v--ph" data-company-href="whatsapp" data-company="whatsapp" href="#contact">[رقم الواتساب]</a></div>
+          </div>
+          <div class="ct__row">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3c0 1.1-.9 2-2 2A16.5 16.5 0 0 1 4.5 5.5c0-1.1.9-2 2-2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            <div><span class="ct__k">تليفون</span><a class="ct__v ct__v--ph" data-company-href="tel" data-company="phone" href="#contact">[رقم التليفون]</a></div>
+          </div>
+          <div class="ct__row">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+            <div><span class="ct__k">العنوان</span><span class="ct__v" data-company="address">[العنوان — المنصورة]</span></div>
+          </div>
+          <div class="ct__row">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v5l3.5 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <div><span class="ct__k">مواعيد العمل</span><span class="ct__v" data-company="hours">[٩ص – ٦م]</span></div>
+          </div>
+        </div>
+        <a class="btn btn--ghost" data-company-href="map" href="#contact" style="margin-top:16px;width:100%">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 4 3 6.5v13L9 17l6 2.5 6-2.5v-13L15 6.5 9 4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9 4v13M15 6.5v13" stroke="currentColor" stroke-width="1.5"/></svg>
+          افتح الموقع على الخريطة
+        </a>
+      </div>
+
+      <form class="form" id="lead-form" data-reveal novalidate>
+        <h3>اطلب معاينة</h3>
+        <p class="form__hint">املأ البيانات وهنكلمك في نفس يوم العمل.</p>
+        <div class="field">
+          <label for="f-name">الاسم</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" placeholder="اسمك الكريم" required>
+        </div>
+        <div class="field">
+          <label for="f-phone">رقم الموبايل</label>
+          <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx" required>
+        </div>
+        <div class="field">
+          <label for="f-type">نوع المشروع</label>
+          <select id="f-type" name="type">
+            <option>فيلا / بيت</option>
+            <option>عمارة سكنية</option>
+            <option>شقة — تشطيب</option>
+            <option>محل أو مكتب</option>
+            <option>إشراف هندسي فقط</option>
+            <option>أخرى</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-msg">تفاصيل سريعة</label>
+          <textarea id="f-msg" name="msg" placeholder="المساحة، المكان، وميعاد البداية التقريبي"></textarea>
+        </div>
+        <button class="btn btn--primary" type="submit">ابعت الطلب</button>
+        <p class="form__msg" id="form-msg" role="status" aria-live="polite"></p>
+        <p style="font-size:11.5px;color:var(--muted);margin-top:12px">البيانات بتاعة النموذج بتتجمع في مكان واحد للشركة، ومش بتتبعت لأي جهة تانية.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft__grid">
+      <div>
+        <a class="brand" href="#top" aria-label="جبستيك — أعلى الصفحة">
+          <svg class="brand__mark" viewBox="0 0 34 34" aria-hidden="true" fill="none">
+            <rect x=".75" y=".75" width="32.5" height="32.5" stroke="#FAF8F4" stroke-opacity=".5" stroke-width="1.2"/>
+            <path d="M9 27V13.6L17 9l8 4.6V27" stroke="#FAF8F4" stroke-width="1.3"/>
+            <path d="M13.6 27v-7.4h6.8V27" stroke="#FAF8F4" stroke-width="1.3"/>
+            <path d="M17 9v4.6" stroke="#C9A88E" stroke-width="1.3"/>
+          </svg>
+          <span class="brand__txt"><span class="brand__name">جبستيك</span><span class="brand__sub">Architecture &amp; Contracting</span></span>
+        </a>
+        <p style="margin-top:18px">مكتب معماري وشركة مقاولات في المنصورة. تصميم، تنفيذ، وإشراف هندسي — من أول رسمة لحد تسليم المفتاح.</p>
+      </div>
+      <div>
+        <h4>الصفحة</h4>
+        <ul>
+          <li><a href="#about">من نحن</a></li>
+          <li><a href="#services">خدماتنا</a></li>
+          <li><a href="#work">أعمالنا</a></li>
+          <li><a href="#why">لماذا نحن</a></li>
+          <li><a href="#contact">تواصل</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>تواصل</h4>
+        <ul>
+          <li><a data-company-href="tel" href="#contact" data-company="phone">[رقم التليفون]</a></li>
+          <li><a data-company-href="whatsapp" href="#contact" data-company="whatsapp">[رقم الواتساب]</a></li>
+          <li><a data-company-href="facebook" href="#contact">[صفحة فيسبوك]</a></li>
+          <li><span data-company="address">[العنوان — المنصورة]</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft__bottom">
+      <span>© <span id="year">2026</span> جبستيك — جميع الحقوق محفوظة.</span>
+      <span>نسخة تصميم مبدئية · البيانات بين الأقواس تُستبدل ببيانات الشركة.</span>
+    </div>
+  </div>
+</footer>
+<script>
+/* ============================================================
+   ١) بيانات الشركة — عدّل هنا بس، والصفحة كلها بتتحدث لوحدها.
+      سيب القوسين [ ] فاضيين لو مش عارف القيمة، وهتظهر زي ما هي.
+   ============================================================ */
+const COMPANY = {
+  name:      "جبستيك",
+  phone:     "[رقم التليفون]",        // مثال: 01000000000
+  whatsapp:  "[رقم الواتساب]",        // مثال: 201000000000 (بكود الدولة بدون +)
+  address:   "[العنوان — المنصورة]",
+  hours:     "[٩ص – ٦م]",
+  mapQuery:  "المنصورة، الدقهلية",     // يتحول لرابط بحث على خرائط جوجل
+  facebook:  "[رابط فيسبوك]",
+  email:     "[البريد الإلكتروني]"
+};
+
+(function () {
+  "use strict";
+  const isPlaceholder = v => !v || /\[|\]/.test(v);
+  const digits = v => String(v).replace(/[^\d+]/g, "");
+
+  /* ---------- تعبئة البيانات ---------- */
+  document.querySelectorAll("[data-company]").forEach(el => {
+    const key = el.getAttribute("data-company");
+    if (COMPANY[key]) el.textContent = COMPANY[key];
+  });
+
+  const hrefFor = {
+    tel:      () => isPlaceholder(COMPANY.phone) ? null : "tel:" + digits(COMPANY.phone),
+    whatsapp: () => isPlaceholder(COMPANY.whatsapp) ? null : "https://wa.me/" + digits(COMPANY.whatsapp),
+    map:      () => COMPANY.mapQuery ? "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(COMPANY.mapQuery) : null,
+    facebook: () => isPlaceholder(COMPANY.facebook) ? null : COMPANY.facebook,
+    email:    () => isPlaceholder(COMPANY.email) ? null : "mailto:" + COMPANY.email
+  };
+
+  document.querySelectorAll("[data-company-href]").forEach(el => {
+    const kind = el.getAttribute("data-company-href");
+    const href = hrefFor[kind] ? hrefFor[kind]() : null;
+    if (href) {
+      el.setAttribute("href", href);
+      if (kind === "whatsapp" || kind === "facebook") { el.target = "_blank"; el.rel = "noopener"; }
+    } else {
+      el.setAttribute("data-placeholder", "true");
+      el.setAttribute("title", "هيتم تفعيل الزرار بعد إضافة الرقم في بيانات الشركة");
+      el.removeAttribute("aria-disabled");
+      el.addEventListener("click", ev => {
+        ev.preventDefault();
+        note("الزرار ده هيتفعّل أول ما بيانات الشركة الحقيقية تتضاف في أعلى كود الصفحة.");
+      });
+    }
+  });
+
+  /* ---------- تنبيه صغير ---------- */
+  let noteEl, noteTimer;
+  function note(text) {
+    if (!noteEl) {
+      noteEl = document.createElement("div");
+      noteEl.setAttribute("role", "status");
+      noteEl.style.cssText = "position:fixed;inset-inline:16px;bottom:16px;z-index:200;background:#14140F;color:#FAF8F4;" +
+        "font:600 13px/1.7 'Noto Kufi Arabic',system-ui,sans-serif;padding:14px 16px;border-radius:2px;" +
+        "box-shadow:0 18px 40px -20px rgba(0,0,0,.6);opacity:0;transform:translateY(8px);transition:opacity .25s,transform .25s;" +
+        "max-width:520px;margin-inline:auto";
+      document.body.appendChild(noteEl);
+    }
+    noteEl.textContent = text;
+    requestAnimationFrame(() => { noteEl.style.opacity = "1"; noteEl.style.transform = "none"; });
+    clearTimeout(noteTimer);
+    noteTimer = setTimeout(() => { noteEl.style.opacity = "0"; noteEl.style.transform = "translateY(8px)"; }, 4200);
+  }
+
+  /* ---------- قائمة الموبايل ---------- */
+  const burger = document.querySelector(".burger");
+  const mnav = document.getElementById("mnav");
+  if (burger && mnav) {
+    const setOpen = open => {
+      burger.setAttribute("aria-expanded", String(open));
+      burger.setAttribute("aria-label", open ? "إغلاق القائمة" : "فتح القائمة");
+      mnav.setAttribute("data-open", String(open));
+    };
+    burger.addEventListener("click", () => setOpen(burger.getAttribute("aria-expanded") !== "true"));
+    mnav.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setOpen(false)));
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape" && burger.getAttribute("aria-expanded") === "true") { setOpen(false); burger.focus(); }
+    });
+    window.addEventListener("resize", () => { if (window.innerWidth >= 900) setOpen(false); });
+  }
+
+  /* ---------- ظهور تدريجي ---------- */
+  const items = document.querySelectorAll("[data-reveal]");
+  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(en => {
+        if (en.isIntersecting) { en.target.classList.add("is-in"); io.unobserve(en.target); }
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+    items.forEach((el, i) => {
+      el.style.transitionDelay = Math.min(i % 4, 3) * 70 + "ms";
+      io.observe(el);
+    });
+  } else {
+    items.forEach(el => el.classList.add("is-in"));
+  }
+
+  /* ---------- النموذج ---------- */
+  const form = document.getElementById("lead-form");
+  const msg = document.getElementById("form-msg");
+  if (form && msg) {
+    form.addEventListener("submit", e => {
+      e.preventDefault();
+      const name = form.querySelector("#f-name");
+      const phone = form.querySelector("#f-phone");
+      const okPhone = /^0?1[0-9]{9}$/.test(phone.value.replace(/\s|-/g, ""));
+      if (!name.value.trim() || !okPhone) {
+        msg.textContent = !name.value.trim() ? "اكتب اسمك الأول." : "اكتب رقم موبايل صحيح (١١ رقم يبدأ بـ 01).";
+        msg.setAttribute("data-show", "true");
+        (name.value.trim() ? phone : name).focus();
+        return;
+      }
+      msg.textContent = "تم تجهيز طلبك ✓ — النموذج ده نسخة تصميمية، وهيتربط بواتساب الشركة أو بالإيميل قبل النشر.";
+      msg.setAttribute("data-show", "true");
+      form.reset();
+    });
+  }
+
+  /* ---------- السنة ---------- */
+  const y = document.getElementById("year");
+  if (y) y.textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
